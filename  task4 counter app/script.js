@@ -9,8 +9,8 @@ let text_dec = document.getElementById("text_dec");
 /* ===== COUNTER (CLOSURE) ===== */
 function Counter(start) {
   let count = start;
-  const MIN = -10;
-  const MAX = 40;
+  const MIN = 0;
+  const MAX = 15;
 
   return {
     increment(id) {

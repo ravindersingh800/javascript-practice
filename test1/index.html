@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Length Counter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+<main>
+        <div class="bg-red-500 h-screen flex flex-col items-center justify-center gap-4">
+            
+            <input 
+                type="text" 
+                placeholder="Enter text" 
+                id="inputt"
+                class="p-2 rounded"
+            >
+
+            <button 
+                onclick="findLength()" 
+                class="bg-black text-white px-4 py-2 rounded"
+            >
+                Length
+            </button>
+
+            <div class="text-white text-xl">
+                Length: <span id="result">0</span>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
